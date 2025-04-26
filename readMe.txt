@@ -4,3 +4,6 @@ Por hacer en la pagina
 2. Integrar fotos
 3. Crear contenido de las paginas 
 4. Mejorar archivo css
+5. Pensar en que más se puede hacer para mejorar la página web 
+
+
