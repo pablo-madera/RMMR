@@ -10,6 +10,8 @@ header #rmmr {
   border: 1px solid;
   font-size: small;
   margin: 0%;
+  text-decoration: none;
+  color: inherit;
 }
 
 body{
@@ -55,4 +57,9 @@ footer{
   padding: 10px;
 }
 
+.email,
+.telefono {
 
+  text-decoration: none;
+  color: inherit;
+}
