@@ -14,4 +14,5 @@ document.addEventListener('DOMContentLoaded', function () {
     utils.loadClass('footer', './Content/footer.html');  // Cargar el footer
     utils.loadClass('telefono', './Content/telefono.html');
     utils.loadClass('email', './Content/email.html');
+    utils.loadClass('direccion', './Content/direccion.html');
 });

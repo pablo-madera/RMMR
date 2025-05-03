@@ -1,65 +1,73 @@
-*{
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: small;
+body { 
+  font-family: 'Times New Roman', Times, serif;
+  background-color: #2C3E50;
+  color: #FAFAFA;
 }
 
-header #rmmr {
-  border: solid 2px black;
-  padding: 1px;
-  text-align: left;
-  border: 1px solid;
-  font-size: small;
-  margin: 0%;
+header {
+  display: flex;
+  padding: 0px 0px;
+  margin: 0 0;
+  align-items: center;
+  border-bottom: 2px solid #fafafa;
+}
+
+h1, pre {
+  font-size: large;  
+  font-weight: initial;
+  font-family: inherit;
+  border-bottom: none;
+}
+
+#propietaria {
+  margin: 0;
+  padding-left: 10px;
+  border-bottom: none;
+}
+
+#propietaria a{
   text-decoration: none;
   color: inherit;
+  
 }
 
-body{
-  margin: 0px;
+#actividad {
+  text-align: right;
+  margin: 0;
+  justify-content: end;
+  border-bottom: none;
 }
 
-main{
-  margin: 20px;
-}
-
-#navbar ul{
-  list-style-type: none;
-  background-color: #333;
-  padding: 0px;
-  margin: 0px;
-  overflow: hidden;
+#navbar {
+  display: flex;
+  justify-content: center;
 }
 
 #navbar a{
-  color: white;
-  text-decoration: none;
-  padding: 10px;
-  display: block;    
+  color: #FAFAFA;
+  border-bottom: 1px solid #FAFAFA;
+  display: inline-block;
+  margin: 15px;
+  padding: 5px;
   text-align: center;
+  text-decoration: none;
+  transition: background-color 1.3s;
 }
 
-nav a:hover {
-    background-color: white;
-    color: #333;
-    border: 1px solid #333;
-    font-weight: bolder;
+#navbar a:hover {
+  background-color: #FAFAFA;
+  color: #2C3E50;
+  font-weight: bold;
 }
-
-#navbar li{
-    float: left;
-  }
-
-header {
-    text-align: center;
-  }
 
 footer{
-  padding: 10px;
+  font-size: small;
+  text-align: center;
+  border-top: 1px solid #FAFAFA
 }
 
-.email,
-.telefono {
-
+.email, .telefono {
   text-decoration: none;
   color: inherit;
 }
+

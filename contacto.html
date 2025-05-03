@@ -4,24 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-    <title>RMMR | Contacto</title>
+    <title>Contacto | RMMR</title>
 </head>
 <body id="inicio">
     <header id="header"></header>
     <nav id="navbar"></nav>
     <main>
-        <h3>Contacto</h3>
+        <h3>¡Contactános!</h3>
+        <p>¿Tienes alguna pregunta o comentario? ¡No dudes en escribirnos!</p>
+
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div><br>
+
+            <div class="form-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required>
+            </div><br>
+
+            <div class="form-group">
+                <label for="asunto">Asunto:</label>
+                <input type="text" id="asunto" name="asunto">
+            </div><br>
+
+            <div class="form-group">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            </div><br>
+
+            <button type="submit">Enviar Mensaje</button><br>
+        </form><br>
+        
         <table>
+            <th colspan="2">Información de contacto:</th>
             <tr>
                 <td>Teléfono:</td>
                 <td><a class="telefono"></a></td>
             </tr>
             <tr>
-                <td>E-mail:<E-mail></E-mail></td>
+                <td>E-mail:</td>
                 <td><a class="email"></a></td>
             </tr>
+            <tr>
+                <td>Dirección:</td>
+                <td><span class="direccion"></span></td>
+            </tr>
         </table>
-        <p>Si tiene alguna pregunta o sugerencia, no dude en contactarme.</p>
     </main>
     <footer id="footer"></footer>
     <script type="module" src="./main.js"></script>
