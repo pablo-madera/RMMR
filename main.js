@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', function () {
     utils.loadId('footer', './Content/footer.html');  // Cargar el footer
     utils.loadId('telefono', './Content/telefono.html');
     utils.loadId('email', './Content/email.html');
+    utils.loadId('index_main', './Content/index_main.html');
 });
 
 document.addEventListener('DOMContentLoaded', function () {
