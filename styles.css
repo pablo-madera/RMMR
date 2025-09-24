@@ -104,6 +104,15 @@ img {
 figcaption {
   text-align: center;
   margin-top: 5px;
+  font-weight: bold;
+  order: -1;
+ 
+}
+
+.ubicacion {
+  text-align: left;
+  margin-top: 10px;
+  order: -1;
 }
 
 iframe {
@@ -132,3 +141,56 @@ footer{
   color: inherit;
 }
 
+/* Estilo exclusivo para el formulario #contactForm */
+#contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto;
+  background-color: #34495E; /* Fondo del formulario */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  box-sizing: border-box;
+}
+
+#contactForm input,
+#contactForm textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #FAFAFA;
+  border-radius: 6px;
+  background-color: #2C3E50;
+  color: #FAFAFA;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: background-color 0.3s, border 0.3s;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+  outline: none;
+  border: 2px solid #1ABC9C;
+  background-color: #3B5360;
+}
+
+#contactForm button[type="submit"] {
+  width: 180px;
+  padding: 12px;
+  margin: 0 auto;
+  background-color: #1ABC9C;
+  color: #FAFAFA;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#contactForm button[type="submit"]:hover {
+  background-color: #16A085;
+}
